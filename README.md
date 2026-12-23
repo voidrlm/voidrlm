@@ -24,7 +24,6 @@ I'm a full-stack and AI developer in Massachusetts, doing my master's in compute
 
 **AI that runs on your things**
 - [**vlc-ai-subs**](https://github.com/voidrlm/vlc-ai-subs) gives VLC subtitles for any video in any language, offline
-- [**PrivateGPT**](https://github.com/voidrlm/PrivateGPT) is a chat app for local Ollama models, so nothing leaves your computer
 - [**Emotion Based Music Player**](https://github.com/voidrlm/Emotion-Based-Music-Player) looks at your face and picks the playlist
 
 **The zooka family**, Chrome extensions with poor impulse control
