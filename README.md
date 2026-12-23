@@ -1,32 +1,46 @@
-<img src="assets/desktop.svg" width="100%" alt="A drawing of a Linux desktop. The top bar holds nine numbered icons, and the words on the screen read: Hey, I'm Arjun. When my computer is missing something, I build it.">
+<img src="assets/everything.svg" width="100%" alt="Hey, I'm Arjun. I build everything. Under the words stand a web page, a desktop computer playing music, a phone with a price chart, a watch, a film with subtitles and a puzzle piece, labelled Web, Desktop, Mobile, Hardware, AI and Extensions.">
 
-I'm a full-stack and AI developer in Massachusetts, doing my master's in computer science at Clark University. I've spent 4+ years shipping web apps, mobile apps and LLM systems for other people. In my spare time I rebuild my own desktop.
+I'm a full-stack and AI developer in Massachusetts, doing my master's in computer science at Clark University. I've spent 4+ years shipping web apps, mobile apps and LLM systems for other people. The rest of the time I build whatever I wish existed, on whatever it has to run on.
 
 [arjunvasu.com](https://arjunvasu.com) · [LinkedIn](https://www.linkedin.com/in/arjun-vasu-0b41612b5/) · [X](https://x.com/voidrlm) · [varjun609@gmail.com](mailto:varjun609@gmail.com)
 
-## Everything in that top bar is a repo
+## Web
 
-1. [**Workspace Previews**](https://github.com/voidrlm/gnome-workspace-previews): tiny live maps of your workspaces
-2. [**Now Playing**](https://github.com/voidrlm/gnome-now-playing): the current track from any player, with controls
-3. [**Lyrics**](https://github.com/voidrlm/lyrics): karaoke for your desktop, each word lighting up as it's sung
-4. [**Audio Battery**](https://github.com/voidrlm/gnome-audio-battery): macOS-style battery rings for AirPods, headphones and speakers
-5. [**System Monitor**](https://github.com/voidrlm/gnome-system-monitor-panel): what's eating your RAM, and a button to close it
-6. [**Claude Usage**](https://github.com/voidrlm/gnome-claude-usage) and [**Codex Usage**](https://github.com/voidrlm/gnome-codex-usage): how close you are to being cut off by your AI
-7. [**Input Lock**](https://github.com/voidrlm/gnome-input-lock): freezes keyboard and mouse; made for cats and toddlers, probably
-8. [**Voice Type**](https://github.com/voidrlm/gnome-voice-type): press Super+V and talk; Whisper types it into any window, all on your machine
-9. [**iPhone Notify**](https://github.com/voidrlm/iphone-notify): iPhone notifications, music and battery on Linux over Bluetooth, with no app on the phone
-
-## Beyond the top bar
-
-**Live on the web**
 - [**betterapply.work**](https://betterapply.work) tailors your résumé, checks the ATS keywords and helps with cover letters and interview prep
 - [**SprintLogs**](https://sprintlogs.com) is a project tracker for developers: sprint boards, notes, shared workspaces and Git commit syncing
+- [**Music Player With Lyrics**](https://github.com/voidrlm/Music-Player-With-Lyrics-Using-React), in React, with the words in time with the song
+- [**Vuetify Form Builder**](https://github.com/voidrlm/Vuetify-Form-Builder-With-Validations) and an [**online shop**](https://github.com/voidrlm/E-Commerce-VueJS), in Vue
 
-**AI that runs on your things**
+## AI
+
 - [**vlc-ai-subs**](https://github.com/voidrlm/vlc-ai-subs) gives VLC subtitles for any video in any language, offline
+- [**Voice Type**](https://github.com/voidrlm/gnome-voice-type): press Super+V and talk; Whisper types it into any window, all on your machine
+- [**Research Assistant**](https://github.com/voidrlm/multi-agent-rag-research-assistant): several agents read your PDFs and links and write a report with its sources
 - [**Emotion Based Music Player**](https://github.com/voidrlm/Emotion-Based-Music-Player) looks at your face and picks the playlist
 
-**The zooka family**, Chrome extensions with poor impulse control
+## Desktop
+
+A whole set of native Linux apps that share one look: a music player, a video player, mail, chat, a calendar, photos, a code editor, a Git client, a task manager and more. Mostly Python and GTK, with some C where every megabyte counts. Those repos are private for now, but these are open:
+
+- [**Lyrics**](https://github.com/voidrlm/lyrics): karaoke for your desktop, each word lighting up as it's sung
+- [**Now Playing**](https://github.com/voidrlm/gnome-now-playing), [**Workspace Previews**](https://github.com/voidrlm/gnome-workspace-previews), [**System Monitor**](https://github.com/voidrlm/gnome-system-monitor-panel) and [**Audio Battery**](https://github.com/voidrlm/gnome-audio-battery) for the GNOME top bar
+- [**Claude Usage**](https://github.com/voidrlm/gnome-claude-usage) and [**Codex Usage**](https://github.com/voidrlm/gnome-codex-usage): how close you are to being cut off by your AI
+- [**Input Lock**](https://github.com/voidrlm/gnome-input-lock) freezes keyboard and mouse; made for cats and toddlers, probably
+
+## Mobile
+
+- [**Crypto Ticker**](https://github.com/voidrlm/Crypto-Ticker-Flutter-App): live coin prices, market caps and volumes, in Flutter
+- Flutter apps taken all the way to the App Store and Google Play, at work
+
+## Hardware
+
+- Firmware for my own **smartwatch**, on an ESP32 with a small AMOLED screen: faces, apps, iPhone notifications and updates over the air
+- [**iPhone Notify**](https://github.com/voidrlm/iphone-notify): iPhone notifications, music and battery on Linux over Bluetooth, with no app on the phone
+
+## Extensions
+
+The zooka family, for Chrome, with poor impulse control:
+
 - [**Adzooka**](https://github.com/voidrlm/adzooka) hits ads
 - [**Darkzooka**](https://github.com/voidrlm/darkzooka) blasts any element into dark mode
 - [**Cachezooka**](https://github.com/voidrlm/cachezooka) flattens cookies, storage and cache
@@ -57,4 +71,4 @@ I'm a full-stack and AI developer in Massachusetts, doing my master's in compute
 
 ---
 
-Is your computer missing something too? [Tell me about it](mailto:varjun609@gmail.com).
+Is something missing that should exist? [Tell me about it](mailto:varjun609@gmail.com).
