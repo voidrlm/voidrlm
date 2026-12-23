@@ -1,4 +1,4 @@
-<img src="assets/desktop.svg" width="100%" alt="A drawing of a Linux desktop. The top bar holds twelve numbered icons, and the words on the screen read: Hey, I'm Arjun. When my computer is missing something, I build it.">
+<img src="assets/desktop.svg" width="100%" alt="A drawing of a Linux desktop. The top bar holds nine numbered icons, and the words on the screen read: Hey, I'm Arjun. When my computer is missing something, I build it.">
 
 I'm a full-stack and AI developer in Massachusetts, doing my master's in computer science at Clark University. I've spent 4+ years shipping web apps, mobile apps and LLM systems for other people. In my spare time I rebuild my own desktop.
 
@@ -9,15 +9,12 @@ I'm a full-stack and AI developer in Massachusetts, doing my master's in compute
 1. [**Workspace Previews**](https://github.com/voidrlm/gnome-workspace-previews): tiny live maps of your workspaces
 2. [**Now Playing**](https://github.com/voidrlm/gnome-now-playing): the current track from any player, with controls
 3. [**Lyrics**](https://github.com/voidrlm/lyrics): karaoke for your desktop, each word lighting up as it's sung
-4. [**Motivation Quotes**](https://github.com/voidrlm/motivation-quotes): your own pep talk, always in view
-5. [**Quick Notes**](https://github.com/voidrlm/gnome-quick-notes): a to-do list and a scratch note, one click away
-6. [**Audio Battery**](https://github.com/voidrlm/gnome-audio-battery): macOS-style battery rings for AirPods, headphones and speakers
-7. [**System Monitor**](https://github.com/voidrlm/gnome-system-monitor-panel): what's eating your RAM, and a button to close it
-8. [**Claude Usage**](https://github.com/voidrlm/gnome-claude-usage) and [**Codex Usage**](https://github.com/voidrlm/gnome-codex-usage): how close you are to being cut off by your AI
-9. [**Keep Awake**](https://github.com/voidrlm/gnome-keep-awake-panel): no dimming, no locking, no sleeping
-10. [**Input Lock**](https://github.com/voidrlm/gnome-input-lock): freezes keyboard and mouse; made for cats and toddlers, probably
-11. [**Voice Type**](https://github.com/voidrlm/gnome-voice-type): press Super+V and talk; Whisper types it into any window, all on your machine
-12. [**iPhone Notify**](https://github.com/voidrlm/iphone-notify): iPhone notifications, music and battery on Linux over Bluetooth, with no app on the phone
+4. [**Audio Battery**](https://github.com/voidrlm/gnome-audio-battery): macOS-style battery rings for AirPods, headphones and speakers
+5. [**System Monitor**](https://github.com/voidrlm/gnome-system-monitor-panel): what's eating your RAM, and a button to close it
+6. [**Claude Usage**](https://github.com/voidrlm/gnome-claude-usage) and [**Codex Usage**](https://github.com/voidrlm/gnome-codex-usage): how close you are to being cut off by your AI
+7. [**Input Lock**](https://github.com/voidrlm/gnome-input-lock): freezes keyboard and mouse; made for cats and toddlers, probably
+8. [**Voice Type**](https://github.com/voidrlm/gnome-voice-type): press Super+V and talk; Whisper types it into any window, all on your machine
+9. [**iPhone Notify**](https://github.com/voidrlm/iphone-notify): iPhone notifications, music and battery on Linux over Bluetooth, with no app on the phone
 
 ## Beyond the top bar
 

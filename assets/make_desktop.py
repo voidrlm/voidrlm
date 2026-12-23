@@ -98,47 +98,33 @@ out.append(f'<path d="M314 16h20M314 23h14M314 30h18" stroke="{INK}" stroke-widt
 out.append(f'<path d="M314 23h7" stroke="{YELLOW}" stroke-width="2.6" stroke-linecap="round"/>')
 tag(3, 324)
 
-# 4 motivation quotes
-text("“One more commit.”", 500, 28.5, 15, INK, "Medium", "middle")
-tag(4, 500)
+# 4 audio battery
+out.append('<rect x="720" y="8" width="88" height="30" rx="15" fill="#ffffff1f"/>')
+ring(739, 23, 8.5, .86, GREEN)
+ring(764, 23, 8.5, .62, GREEN)
+ring(789, 23, 8.5, .31, YELLOW)
+tag(4, 764)
 
-# 5 quick notes
-out.append(f'<rect x="647" y="15" width="17" height="17" rx="4" fill="none" stroke="{INK}" stroke-width="2"/>'
-           f'<path d="M651.500 23.500l3.500 3.500 6-7" fill="none" stroke="{GREEN}" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>')
-tag(5, 655.5)
+# 5 system monitor
+out.append(f'<path d="M826.500 30a11 11 0 1 1 19 0" fill="none" stroke="{INK}" stroke-width="2.6" stroke-linecap="round"/>'
+           f'<path d="M836 25l5-6" stroke="{RED}" stroke-width="2.6" stroke-linecap="round"/>')
+tag(5, 836)
 
-# 6 audio battery
-out.append('<rect x="684" y="8" width="88" height="30" rx="15" fill="#ffffff1f"/>')
-ring(703, 23, 8.5, .86, GREEN)
-ring(728, 23, 8.5, .62, GREEN)
-ring(753, 23, 8.5, .31, YELLOW)
-tag(6, 728)
-
-# 7 system monitor
-out.append(f'<path d="M790.500 30a11 11 0 1 1 19 0" fill="none" stroke="{INK}" stroke-width="2.6" stroke-linecap="round"/>'
-           f'<path d="M800 25l5-6" stroke="{RED}" stroke-width="2.6" stroke-linecap="round"/>')
-tag(7, 800)
-
-# 8 Claude and Codex usage
+# 6 Claude and Codex usage
 for i, (h, c) in enumerate(((7, GREEN), (12, YELLOW), (17, RED))):
-    out.append(f'<rect x="{827 + i * 7}" y="{32 - h}" width="4.500" height="{h}" rx="1.500" fill="{c}"/>')
-tag(8, 836)
+    out.append(f'<rect x="{863 + i * 7}" y="{32 - h}" width="4.500" height="{h}" rx="1.500" fill="{c}"/>')
+tag(6, 872)
 
-# 9 keep awake
-rays = "".join(f'<path d="M872 12.500v2.500" transform="rotate({a} 872 23)"/>' for a in range(0, 360, 45))
-out.append(f'<circle cx="872" cy="23" r="4.800" fill="{YELLOW}"/><g stroke="{YELLOW}" stroke-width="2.200" stroke-linecap="round">{rays}</g>')
-tag(9, 872)
-
-# 10 input lock
+# 7 input lock
 out.append(f'<rect x="900" y="21" width="16" height="12" rx="3" fill="{INK}"/>'
            f'<path d="M903.500 21v-3a4.500 4.500 0 0 1 9 0v3" fill="none" stroke="{INK}" stroke-width="2.400"/>')
-tag(10, 908)
+tag(7, 908)
 
-# 11 voice type
+# 8 voice type
 out.append(f'<rect x="940.500" y="12" width="7" height="13" rx="3.500" fill="{INK}"/>'
            f'<path d="M937 21.500a7 7 0 0 0 14 0M944 28.500v4" fill="none" stroke="{INK}" stroke-width="2.200" stroke-linecap="round"/>'
            f'<circle cx="970" cy="23" r="4" fill="{RED}"/>')
-tag(11, 944)
+tag(8, 944)
 
 # the intro, sung
 start, size = 0.4, 56
@@ -155,7 +141,7 @@ for row, line in enumerate(LYRICS):
         start += 0.36
     start += 0.35
 
-# 12 iPhone notification
+# 9 iPhone notification
 out.append('<g class="n"><rect x="305" y="352" width="390" height="76" rx="18" fill="#0b0d12" fill-opacity=".92"/>'
            f'<rect x="323" y="368" width="26" height="44" rx="6" fill="none" stroke="{INK}" stroke-width="2.400"/>'
            f'<path d="M332 373.500h8" stroke="{INK}" stroke-width="2.400" stroke-linecap="round"/>')
@@ -163,7 +149,7 @@ text("iPhone", 366, 383, 14, DIM, "Medium")
 text("now", 640, 383, 14, DIM, "Regular", "end")
 text("Someone’s reading your profile", 366, 407, 17, INK, "Medium")
 out.append('<circle cx="668" cy="378" r="11" fill="#ffffff26"/>')
-text("12", 668, 383, 13, INK, "Medium", "middle")
+text("9", 668, 383, 13, INK, "Medium", "middle")
 out.append("</g></g></svg>")
 
 path = pathlib.Path(__file__).with_name("desktop.svg")
