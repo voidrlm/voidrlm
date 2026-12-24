@@ -20,7 +20,7 @@ I'm a full-stack and AI developer in Massachusetts, doing my master's in compute
 
 ## Desktop
 
-A whole set of native Linux apps that share one look: a music player, a video player, mail, chat, a calendar, photos, a code editor, a Git client, a task manager and more. Mostly Python and GTK, with some C where every megabyte counts. Those repos are private for now, but these are open:
+A whole set of native Linux apps that share one look: a music player, a video player, mail, chat, a calendar, maps, news, reminders, photos, a code editor, a Git client, a task manager and more, and a hub that ties them together and puts them on my phone. Mostly Python and GTK, with some C where every megabyte counts. Those repos are private for now, but these are open:
 
 - [**Lyrics**](https://github.com/voidrlm/lyrics): karaoke for your desktop, each word lighting up as it's sung
 - [**Now Playing**](https://github.com/voidrlm/gnome-now-playing), [**Workspace Previews**](https://github.com/voidrlm/gnome-workspace-previews), [**System Monitor**](https://github.com/voidrlm/gnome-system-monitor-panel) and [**Audio Battery**](https://github.com/voidrlm/gnome-audio-battery) for the GNOME top bar
@@ -35,7 +35,6 @@ A whole set of native Linux apps that share one look: a music player, a video pl
 ## Hardware
 
 - Firmware for my own **smartwatch**, on an ESP32 with a small AMOLED screen: faces, apps, iPhone notifications and updates over the air
-- [**iPhone Notify**](https://github.com/voidrlm/iphone-notify): iPhone notifications, music and battery on Linux over Bluetooth, with no app on the phone
 
 ## Extensions
 
